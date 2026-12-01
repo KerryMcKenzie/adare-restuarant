@@ -4,76 +4,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us</title>
+    <title>Contact | Adare Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="page-inner">
 
-    <nav>
+    <header class="site-header">
+        <a href="index.html"><img src="images/logo-adare-restaurant.png" alt="Adare Restaurant — home"></a>
+    </header>
 
-    <a href="index.html">RETURN TO HOME</a>
+    <nav class="site-nav" aria-label="Main">
+        <ul>
+            <li><a href="index.html" data-label="Home">Home</a></li>
+            <li><a href="menu.html" data-label="Menu">Menu</a></li>
+            <li><a href="#" data-label="Order Online">Order Online</a></li>
+            <li><a href="#" data-label="Catering">Catering</a></li>
+            <li><a href="contact.html" data-label="Contact" aria-current="page">Contact</a></li>
+        </ul>
+    </nav>
 
-</nav>
+    <main class="page">
+        <div class="container">
 
-
-    <div class="form">
-        <h1>Contact Adare!</h1>
-
-        <form action="/dummy">
-            <div>
-                <label for="first">First Name</label>
-                <input type="text" id="first" name="firstname" value="firstname" placeholder="firstname" required>
+            <div class="page-title">
+                <h1>Contact Adare</h1>
+                <p>Questions, events or feedback — we'd love to hear from you.</p>
             </div>
-            <br>
-            <div>
-                <label for="last">Last Name</label>
-                <input type="text" id="last" name="lastname" value="lastname" placeholder="firstname" required>
+
+            <div class="contact-layout">
+
+                <aside class="card contact-info">
+                    <h2>Visit Us</h2>
+                    <dl>
+                        <dt>Address</dt>
+                        <dd>Main St, Blackabbey<br>Adare, Co. Limerick</dd>
+                        <dt>Hours</dt>
+                        <dd>Tue – Thu · 5pm – 10pm<br>Fri – Sat · 5pm – 11pm<br>Sun · 4pm – 9pm</dd>
+                        <dt>Email</dt>
+                        <dd><a href="mailto:kmckenzie.tech@gmail.com">kmckenzie.tech@gmail.com</a></dd>
+                    </dl>
+                    <a class="btn btn-ghost" href="https://www.opentable.com/" target="_blank" rel="noopener">Reserve with OpenTable</a>
+                </aside>
+
+                <form class="card contact-form" action="/dummy" method="post">
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="first">First name <span class="required" aria-hidden="true">*</span></label>
+                            <input type="text" id="first" name="firstname" placeholder="Jane" autocomplete="given-name" required>
+                        </div>
+                        <div class="field">
+                            <label for="last">Last name <span class="required" aria-hidden="true">*</span></label>
+                            <input type="text" id="last" name="lastname" placeholder="Murphy" autocomplete="family-name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="email">Email <span class="required" aria-hidden="true">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="name@email.com" autocomplete="email" required>
+                        </div>
+                        <div class="field">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+353 61 555 1212" autocomplete="tel">
+                        </div>
+                    </div>
+
+                    <fieldset class="field">
+                        <legend>Preferred method of contact</legend>
+                        <div class="choice-group">
+                            <label class="choice">
+                                <input type="radio" name="contact-method" value="email" checked>
+                                <span>Email</span>
+                            </label>
+                            <label class="choice">
+                                <input type="radio" name="contact-method" value="phone">
+                                <span>Phone</span>
+                            </label>
+                            <label class="choice">
+                                <input type="radio" name="contact-method" value="text">
+                                <span>Text</span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="field">
+                        <label for="message">Message <span class="required" aria-hidden="true">*</span></label>
+                        <textarea id="message" name="message" rows="6" placeholder="How can we help?" required></textarea>
+                    </div>
+
+                    <button class="btn btn-primary" type="submit">Send Message</button>
+                </form>
+
             </div>
-            <br>
+        </div>
+    </main>
 
-            <!-- <div>
-            <input type="radio" name="race" id="half" value="half">
-            <label for="half">Half Marathon</label>
-        </div> -->
-
-            <div>
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" placeholder="name@email.com" required>
-
-            </div>
-            <br>
-            <div>
-                <label for="phone">Phone</label>
-                <input type="email" id="phone" name="phone" placeholder="44+(555)555-1212" required>
-
-            </div>
-            <!-- <div class="container"> -->
-            <h3>Preferred Method of Contact</h3>
-            <div>
-                <input type="radio" name="contact" id="email" value="email">
-                <label for="email">Email</label>
-            </div>
-            <div>
-                <input type="radio" name="contact" id="phone" value="phone">
-                <label for="phone">Phone</label>
-            </div>
-            <div>
-                <input type="radio" name="contact" id="text" value="text">
-                <label for="text">Text</label>
-            </div>
-            <!-- </div> -->
-
-            <p></p>
-
-            <h3>Send us a Message!</h3>
-            <textarea name="message" id="messasge" cols="60" rows="10" placeholder="Type your message here!"></textarea>
-            <p></p>
-            <button>Submit!</button>
-
-
-        </form>
-    </div>
+    <footer class="site-footer">
+        <p>Main St, Blackabbey, Adare, Co. Limerick &nbsp;·&nbsp; &copy; 2026 Adare Restaurant</p>
+    </footer>
 
 </body>
 

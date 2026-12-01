@@ -4,79 +4,178 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menu</title>
+    <title>Menu | Adare Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-
-
 </head>
-<nav>
 
-    <a href="index.html">RETURN TO HOME</a>
+<body class="page-inner">
 
-</nav>
+    <header class="site-header">
+        <a href="index.html"><img src="images/logo-adare-restaurant.png" alt="Adare Restaurant — home"></a>
+    </header>
 
-<body>
+    <nav class="site-nav" aria-label="Main">
+        <ul>
+            <li><a href="index.html" data-label="Home">Home</a></li>
+            <li><a href="menu.html" data-label="Menu" aria-current="page">Menu</a></li>
+            <li><a href="#" data-label="Order Online">Order Online</a></li>
+            <li><a href="#" data-label="Catering">Catering</a></li>
+            <li><a href="contact.html" data-label="Contact">Contact</a></li>
+        </ul>
+    </nav>
 
-    <main>
-        <h1>Adare Restaurant Menu</h1>
-        <h2>Join Us at Adare!</h2>
+    <main class="page">
+        <div class="container">
 
-        <div class="menu-container">
-        <section>
-            <article>
-                <hr>
-                <h3>Starters</h3>
-                <ul>
-                    <li>French Onion Soup -- $7.00</li>
-                    <li>Bacon Wrapped Dates -- $11.00</li>
-                    <li>Roasted Califlower -- $6.00</li>
-                    <li>Braised Cabbage and Beef -- $10.00</li>
-                    <li>Grilled Chicken Wings -- $8.00</li>
-                    <li>Fried Calamari -- $9.00</li>
-                    <li>Fried Mozzarella -- $7.00</li>
+            <div class="page-title">
+                <h1>Dinner Menu</h1>
+                <p>Plates made to share — join us at Adare.</p>
+            </div>
 
+            <ul class="menu-tabs" aria-label="Menu sections">
+                <li><a href="#starters">Starters</a></li>
+                <li><a href="#salads">Salads &amp; Sandwiches</a></li>
+                <li><a href="#mains">Main Courses</a></li>
+            </ul>
 
-                </ul>
-            </article>
+            <div class="menu">
 
-            </section>
-
-            <section>
-                <article>
-                    <hr>
-                    <h3>Salads and Sandwiches</h3>
-                    <ul>
-                        <li>Caesar Salad -- $10.00</li>
-                        <li>Bacon &amp Jam Salad -- $11.00</li>
-                        <li>Roasted Beets &amp Gorgonzola -- $11.00</li>
-                        <li>Classic Chef Salad -- $11.00</li>
-                        <li>Grilled Chicken Salad -- $14.00</li>
-
+                <section class="menu-section" id="starters" aria-labelledby="starters-title">
+                    <h2 id="starters-title">Starters</h2>
+                    <p class="menu-section-note">Perfect for sharing around the table</p>
+                    <ul class="menu-items">
+                        <li class="menu-item">
+                            <div class="menu-item-head">
+                                <h3>French Onion Soup</h3><span class="price">7</span>
+                            </div>
+                            <p>Caramelised onion broth, toasted crouton, melted gruyère</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="menu-item-head">
+                                <h3>Bacon Wrapped Dates</h3><span class="price">11</span>
+                            </div>
+                            <p>Medjool dates, smoked bacon, balsamic glaze</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="menu-item-head">
+                                <h3>Roasted Cauliflower</h3><span class="price">6</span>
+                            </div>
+                            <p>Charred florets, tahini, toasted almonds (V)</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="menu-item-head">
+                                <h3>Braised Cabbage &amp; Beef</h3><span class="price">10</span>
+                            </div>
+                            <p>Slow-braised beef, buttered savoy cabbage, jus</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="menu-item-head">
+                                <h3>Grilled Chicken Wings</h3><span class="price">8</span>
+                            </div>
+                            <p>Smoked paprika rub, lemon, garlic aioli</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="menu-item-head">
+                                <h3>Fried Calamari</h3><span class="price">9</span>
+                            </div>
+                            <p>Lightly dusted, chilli, lemon, saffron mayo</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="menu-item-head">
+                                <h3>Fried Mozzarella</h3><span class="price">7</span>
+                            </div>
+                            <p>Golden crumb, house marinara (V)</p>
+                        </li>
                     </ul>
-                </article>
+                </section>
 
-            </section>
-
-            <section>
-                <article>
-                    <hr>
-                    <h3>Main Courses</h3>
-                    <ul>
-                        <li>Dijon Roasted Chicken -- $22.00</li>
-                        <li>Bacon Wrapped Filet Mignon -- $24.00</li>
-                        <li>Roasted Chicken &amp Sausage Andouille -- $25.00</li>
-                        <li>Salmon &amp Seasonal Vegetables -- $28.00</li>
-                        <li>Hanger Steak &amp Frites -- $30.00</li>
-
+                <section class="menu-section" id="salads" aria-labelledby="salads-title">
+                    <h2 id="salads-title">Salads &amp; Sandwiches</h2>
+                    <p class="menu-section-note">Add grilled chicken to any salad · 5</p>
+                    <ul class="menu-items">
+                        <li class="menu-item">
+                            <div class="menu-item-head">
+                                <h3>Caesar Salad</h3><span class="price">10</span>
+                            </div>
+                            <p>Cos lettuce, parmesan, garlic croutons, classic dressing</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="menu-item-head">
+                                <h3>Bacon &amp; Jam Salad</h3><span class="price">11</span>
+                            </div>
+                            <p>Crisp bacon, onion jam, mixed leaves, sherry vinaigrette</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="menu-item-head">
+                                <h3>Roasted Beets &amp; Gorgonzola</h3><span class="price">11</span>
+                            </div>
+                            <p>Heritage beets, walnuts, rocket, honey dressing (V)</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="menu-item-head">
+                                <h3>Classic Chef Salad</h3><span class="price">11</span>
+                            </div>
+                            <p>Ham, turkey, egg, cheddar, tomato, house dressing</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="menu-item-head">
+                                <h3>Grilled Chicken Salad</h3><span class="price">14</span>
+                            </div>
+                            <p>Free-range chicken, avocado, cherry tomato, herb dressing</p>
+                        </li>
                     </ul>
-                </article>
+                </section>
 
-            </section>
-            
+                <section class="menu-section" id="mains" aria-labelledby="mains-title">
+                    <h2 id="mains-title">Main Courses</h2>
+                    <p class="menu-section-note">Served with seasonal sides</p>
+                    <ul class="menu-items">
+                        <li class="menu-item">
+                            <div class="menu-item-head">
+                                <h3>Dijon Roasted Chicken</h3><span class="price">22</span>
+                            </div>
+                            <p>Half chicken, dijon &amp; thyme crust, roast potatoes</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="menu-item-head">
+                                <h3>Bacon Wrapped Filet Mignon</h3><span class="price">24</span>
+                            </div>
+                            <p>Centre-cut filet, peppercorn sauce, greens</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="menu-item-head">
+                                <h3>Roasted Chicken &amp; Andouille Sausage</h3><span class="price">25</span>
+                            </div>
+                            <p>Smoked sausage, peppers, onions, spiced rice</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="menu-item-head">
+                                <h3>Salmon &amp; Seasonal Vegetables</h3><span class="price">28</span>
+                            </div>
+                            <p>Pan-seared fillet, lemon butter, market vegetables</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="menu-item-head">
+                                <h3>Hanger Steak &amp; Frites</h3><span class="price">30</span>
+                            </div>
+                            <p>Chargrilled hanger, chimichurri, hand-cut fries</p>
+                        </li>
+                    </ul>
+                </section>
+
+                <p class="menu-footnote">(V) Vegetarian. Please tell your server about any allergies or dietary
+                    requirements. A 12.5% service charge applies to parties of 6 or more.</p>
+
+            </div>
         </div>
-
-
     </main>
+
+    <footer class="site-footer">
+        <p>Main St, Blackabbey, Adare, Co. Limerick &nbsp;·&nbsp; &copy; 2026 Adare Restaurant</p>
+    </footer>
 
 </body>
 
