@@ -87,6 +87,7 @@ a {
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
+select:focus-visible,
 textarea:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
@@ -487,6 +488,7 @@ textarea:focus-visible {
 }
 
 .field input,
+.field select,
 .field textarea {
   width: 100%;
   padding: 13px 14px;
@@ -505,11 +507,13 @@ textarea:focus-visible {
 }
 
 .field input:hover,
+.field select:hover,
 .field textarea:hover {
   border-color: rgba(255, 255, 255, 0.4);
 }
 
 .field input:focus,
+.field select:focus,
 .field textarea:focus {
   border-color: var(--accent);
   background: rgba(255, 255, 255, 0.1);
@@ -519,6 +523,39 @@ textarea:focus-visible {
 .field textarea {
   min-height: 150px;
   resize: vertical;
+}
+
+/* Native select with a custom brass chevron */
+.field select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 40px;
+  background-image: linear-gradient(45deg, transparent 50%, var(--accent) 50%),
+    linear-gradient(135deg, var(--accent) 50%, transparent 50%);
+  background-position: calc(100% - 20px) 50%, calc(100% - 15px) 50%;
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+.field select option {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* Light calendar/clock icons on the dark inputs */
+.field input[type="date"],
+.field input[type="time"] {
+  color-scheme: dark;
+}
+
+.form-row-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.form-heading {
+  font-size: 30px;
+  margin-bottom: 24px;
 }
 
 fieldset.field {
@@ -594,11 +631,13 @@ fieldset.field {
 @media (max-width: 760px) {
   .menu-items,
   .contact-layout,
-  .form-row {
+  .form-row,
+  .form-row-3 {
     grid-template-columns: 1fr;
   }
 
-  .form-row {
+  .form-row,
+  .form-row-3 {
     gap: 0;
   }
 

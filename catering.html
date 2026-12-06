@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catering | Adare Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-inner">
+
+    <header class="site-header">
+        <a href="index.html"><img src="images/logo-adare-restaurant.png" alt="Adare Restaurant — home"></a>
+    </header>
+
+    <nav class="site-nav" aria-label="Main">
+        <ul>
+            <li><a href="index.html" data-label="Home">Home</a></li>
+            <li><a href="menu.html" data-label="Menu">Menu</a></li>
+            <li><a href="#" data-label="Order Online">Order Online</a></li>
+            <li><a href="catering.html" data-label="Catering" aria-current="page">Catering</a></li>
+            <li><a href="contact.html" data-label="Contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="page">
+        <div class="container">
+
+            <div class="page-title">
+                <h1>Catering</h1>
+                <p>Bring the Adare table to your next gathering.</p>
+            </div>
+
+            <div class="contact-layout">
+
+                <aside class="card contact-info">
+                    <h2>Let Us Cook for You</h2>
+                    <p>From relaxed family celebrations to formal dinners and corporate lunches, our kitchen brings
+                        seasonal Limerick produce and the same care you'll find in the dining room to your event.</p>
+                    <p>We cater events of <strong>20 to 150 guests</strong>. Tell us a little about your plans and
+                        we'll come back to you with a tailored menu, a quote and our availability.</p>
+                    <dl>
+                        <dt>Notice</dt>
+                        <dd>Please enquire at least two weeks before your event.</dd>
+                        <dt>Service styles</dt>
+                        <dd>Drop-off platters · Buffet · Plated dinner</dd>
+                        <dt>Questions?</dt>
+                        <dd><a href="contact.html">Get in touch</a></dd>
+                    </dl>
+                </aside>
+
+                <form class="card contact-form" action="/dummy" method="post">
+                    <h2 class="form-heading">Catering Enquiry</h2>
+
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="first">First name <span class="required" aria-hidden="true">*</span></label>
+                            <input type="text" id="first" name="firstname" placeholder="Jane" autocomplete="given-name" required>
+                        </div>
+                        <div class="field">
+                            <label for="last">Last name <span class="required" aria-hidden="true">*</span></label>
+                            <input type="text" id="last" name="lastname" placeholder="Murphy" autocomplete="family-name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="email">Email <span class="required" aria-hidden="true">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="name@email.com" autocomplete="email" required>
+                        </div>
+                        <div class="field">
+                            <label for="phone">Phone <span class="required" aria-hidden="true">*</span></label>
+                            <input type="tel" id="phone" name="phone" placeholder="+353 61 555 1212" autocomplete="tel" required>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="company">Company / organisation</label>
+                        <input type="text" id="company" name="company" autocomplete="organization">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="event-type">Type of event <span class="required" aria-hidden="true">*</span></label>
+                            <select id="event-type" name="event-type" required>
+                                <option value="" disabled selected>Choose one</option>
+                                <option>Birthday</option>
+                                <option>Christening / Communion</option>
+                                <option>Corporate lunch</option>
+                                <option>Cocktail reception</option>
+                                <option>Engagement</option>
+                                <option>Holiday party</option>
+                                <option>Private dinner</option>
+                                <option>Rehearsal dinner</option>
+                                <option>Wedding</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="guests">Number of guests <span class="required" aria-hidden="true">*</span></label>
+                            <input type="number" id="guests" name="guests" min="20" max="150" placeholder="20 – 150" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row form-row-3">
+                        <div class="field">
+                            <label for="event-date">Event date <span class="required" aria-hidden="true">*</span></label>
+                            <input type="date" id="event-date" name="event-date" required>
+                        </div>
+                        <div class="field">
+                            <label for="start-time">Start time <span class="required" aria-hidden="true">*</span></label>
+                            <input type="time" id="start-time" name="start-time" step="1800" required>
+                        </div>
+                        <div class="field">
+                            <label for="end-time">End time <span class="required" aria-hidden="true">*</span></label>
+                            <input type="time" id="end-time" name="end-time" step="1800" required>
+                        </div>
+                    </div>
+
+                    <fieldset class="field">
+                        <legend>Service style</legend>
+                        <div class="choice-group">
+                            <label class="choice">
+                                <input type="radio" name="service" value="drop-off" checked>
+                                <span>Drop-off</span>
+                            </label>
+                            <label class="choice">
+                                <input type="radio" name="service" value="buffet">
+                                <span>Buffet</span>
+                            </label>
+                            <label class="choice">
+                                <input type="radio" name="service" value="plated">
+                                <span>Plated</span>
+                            </label>
+                            <label class="choice">
+                                <input type="radio" name="service" value="unsure">
+                                <span>Not sure yet</span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="field">
+                        <label for="venue">Venue address <span class="required" aria-hidden="true">*</span></label>
+                        <input type="text" id="venue" name="venue" placeholder="Venue name or street address" autocomplete="street-address" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="town">Town / county <span class="required" aria-hidden="true">*</span></label>
+                            <input type="text" id="town" name="town" placeholder="Adare, Co. Limerick" required>
+                        </div>
+                        <div class="field">
+                            <label for="eircode">Eircode</label>
+                            <input type="text" id="eircode" name="eircode" placeholder="V94 XXXX" autocomplete="postal-code">
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="message">Additional information</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Dietary needs, menu ideas, budget, anything else we should know"></textarea>
+                    </div>
+
+                    <button class="btn btn-primary" type="submit">Submit Enquiry</button>
+                </form>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>Main St, Blackabbey, Adare, Co. Limerick &nbsp;·&nbsp; &copy; 2026 Adare Restaurant</p>
+    </footer>
+
+</body>
+
+</html>
